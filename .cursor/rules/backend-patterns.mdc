@@ -1,0 +1,44 @@
+---
+description: Express and MongoDB patterns for the HouseBuddy backend
+globs: apps/backend/**/*.ts
+alwaysApply: false
+---
+
+# Backend Patterns
+
+## Controller Pattern
+
+Controllers are plain async functions — no classes:
+
+```typescript
+export async function getResource(req: Request, res: Response) {
+  const resource = await Model.findById(req.params.id);
+  if (!resource) throw new AppError("Not found", 404, "NOT_FOUND");
+  res.json({ success: true, data: resource });
+}
+```
+
+## Auth in Controllers
+
+Always get the current user via Clerk then look up the DB record:
+
+```typescript
+const { userId } = getAuth(req);
+const user = await User.findOne({ clerkId: userId });
+```
+
+## Mongoose Guidelines
+
+- Define interfaces (`IUser`) and use `model<IInterface>`
+- Use `lean()` for read-only queries that don't need Mongoose methods
+- Add indexes for fields used in `find()` filters or sorts
+- Never expose `__v` in responses
+
+## Response Shape
+
+Always follow `ApiResponse<T>` / `ApiError` from `@housebuddy/shared`:
+
+```typescript
+res.json({ success: true, data: result });          // success
+throw new AppError("message", statusCode, "CODE");  // error (caught by errorHandler)
+```

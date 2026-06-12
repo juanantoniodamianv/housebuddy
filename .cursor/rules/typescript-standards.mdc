@@ -1,0 +1,42 @@
+---
+description: TypeScript coding standards for HouseBuddy
+globs: **/*.ts,**/*.tsx
+alwaysApply: false
+---
+
+# TypeScript Standards
+
+## Strict Rules
+
+- No `any` — use `unknown` and narrow, or define a proper type
+- Use `type` imports: `import type { Foo } from '...'`
+- Prefer `interface` for object shapes, `type` for unions/computed types
+- All function parameters and return types should be inferable; explicit types only when needed for clarity
+
+## Error Handling
+
+```typescript
+// ❌ BAD — swallowed error
+try {
+  await doSomething();
+} catch (e) {}
+
+// ✅ GOOD — throw AppError in controllers
+throw new AppError("Resource not found", 404, "NOT_FOUND");
+```
+
+## Validation
+
+Always validate external input with Zod before using it:
+
+```typescript
+const parsed = schema.safeParse(req.body);
+if (!parsed.success) {
+  throw new AppError(parsed.error.message, 400, "VALIDATION_ERROR");
+}
+```
+
+## Async/Await
+
+- Use `async/await` over `.then()` chains
+- `express-async-errors` is installed — thrown errors in async handlers propagate to `errorHandler`

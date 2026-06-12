@@ -1,0 +1,38 @@
+---
+description: HouseBuddy project overview and architecture
+alwaysApply: true
+---
+
+# HouseBuddy — Project Overview
+
+A marketplace connecting household service workers with clients.
+
+## Monorepo Structure
+
+```
+housebuddy/
+├── apps/
+│   ├── frontend/     # Next.js 15 + Clerk + Tailwind (port 3000)
+│   └── backend/      # Node.js + Express + MongoDB (port 4000)
+└── packages/
+    └── shared/       # Shared TypeScript types (@housebuddy/shared)
+```
+
+## Key Conventions
+
+- **Package manager**: pnpm (workspaces)
+- **TypeScript**: strict mode everywhere, no `any`
+- **Auth**: Clerk handles auth; backend verifies via `@clerk/express`
+- **Shared types**: Always import domain types from `@housebuddy/shared`
+- **API responses**: Always use `ApiResponse<T>` / `ApiError` shapes from shared
+- **Error handling**: Throw `AppError` in controllers; never expose raw errors to clients
+
+## Run Commands
+
+```bash
+pnpm dev          # Start all apps in parallel
+pnpm test         # Run all tests
+pnpm typecheck    # TypeScript check all workspaces
+pnpm lint         # ESLint all workspaces
+pnpm format       # Prettier all files
+```

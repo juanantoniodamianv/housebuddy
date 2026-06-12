@@ -1,0 +1,38 @@
+---
+description: Next.js and React patterns for the HouseBuddy frontend
+globs: apps/frontend/**/*.tsx,apps/frontend/**/*.ts
+alwaysApply: false
+---
+
+# Frontend Patterns
+
+## Component Rules
+
+- Use Server Components by default; add `"use client"` only when needed (event handlers, hooks, browser APIs)
+- Colocate component-specific logic; extract to `hooks/` only when reused
+- Props interfaces go above the component, not in a separate file unless shared
+
+## Auth Guards
+
+Use Clerk's `auth()` server-side for data fetching:
+
+```typescript
+// Server Component
+import { auth } from "@clerk/nextjs/server";
+
+const { userId } = await auth();
+if (!userId) redirect("/sign-in");
+```
+
+Use `<SignedIn>` / `<SignedOut>` in layouts for conditional UI.
+
+## API Calls
+
+Use the `apiFetch` helper in `src/lib/api.ts` — it handles base URL and auth headers automatically.
+
+## Styling
+
+- **Design system**: cream/terra/forest/sand color palette (see `tailwind.config.ts`)
+- **Typography**: `font-display` (Playfair) for headings, `font-body` (DM Sans) for text
+- Use Tailwind utility classes; avoid inline styles
+- Responsive: mobile-first with `md:` / `lg:` breakpoints
