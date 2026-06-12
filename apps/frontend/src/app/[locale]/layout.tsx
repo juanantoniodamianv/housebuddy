@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
 import { ClerkProvider } from "@clerk/nextjs";
+import { enUS, esES } from "@clerk/localizations";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { hasLocale } from "next-intl";
 
+import type { Locale } from "@/i18n/routing";
 import { routing } from "@/i18n/routing";
 import "../globals.css";
+
+const clerkLocalizations: Record<Locale, typeof esES> = {
+  es: esES,
+  en: enUS,
+};
 
 interface LocaleLayoutProps {
   children: React.ReactNode;
@@ -41,7 +48,7 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
   const messages = await getMessages();
 
   return (
-    <ClerkProvider>
+    <ClerkProvider localization={clerkLocalizations[locale as Locale]}>
       <html lang={locale}>
         <body>
           <NextIntlClientProvider messages={messages}>

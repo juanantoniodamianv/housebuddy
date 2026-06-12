@@ -13,6 +13,7 @@
     "test:coverage": "vitest run --coverage"
   },
   "dependencies": {
+    "@clerk/localizations": "^4.8.1",
     "@clerk/nextjs": "^6.0.0",
     "@housebuddy/shared": "workspace:*",
     "next": "^15.0.0",
