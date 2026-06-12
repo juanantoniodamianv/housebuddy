@@ -1,10 +1,17 @@
 import Link from "next/link";
 
-import { Navbar } from "@/components/layout/Navbar";
-import { ServiceCategoryCard } from "@/components/ui/ServiceCategoryCard";
-import { HeroSearch } from "@/components/ui/HeroSearch";
+import type { ServiceCategory } from "@housebuddy/shared";
 
-const CATEGORIES = [
+import { Navbar } from "@/components/layout/Navbar";
+import { HeroSearch } from "@/components/ui/HeroSearch";
+import { ServiceCategoryGrid } from "@/components/organisms/ServiceCategoryGrid";
+
+const CATEGORIES: Array<{
+  slug: ServiceCategory;
+  label: string;
+  icon: string;
+  description: string;
+}> = [
   { slug: "cleaning", label: "Cleaning", icon: "✦", description: "Deep cleans, regular upkeep" },
   { slug: "plumbing", label: "Plumbing", icon: "◈", description: "Leaks, installs & more" },
   { slug: "electrical", label: "Electrical", icon: "◎", description: "Safe, certified work" },
@@ -54,11 +61,7 @@ export default function HomePage() {
           <p className="mb-12 font-body text-sand-500">
             Browse by service category and find the right professional.
           </p>
-          <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
-            {CATEGORIES.map((cat) => (
-              <ServiceCategoryCard key={cat.slug} {...cat} />
-            ))}
-          </div>
+          <ServiceCategoryGrid categories={CATEGORIES} />
         </div>
       </section>
 
