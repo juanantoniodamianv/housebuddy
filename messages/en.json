@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "title": "HouseBuddy — Home Services Made Simple",
+    "description": "Connect with trusted local workers for cleaning, repairs, and every home task. Quality service, your neighborhood."
+  },
+  "nav": {
+    "services": "Services",
+    "workers": "Workers",
+    "signIn": "Sign in",
+    "getStarted": "Get started",
+    "dashboard": "Dashboard"
+  },
+  "home": {
+    "eyebrow": "Your neighborhood, taken care of",
+    "heading": "Home services,",
+    "headingAccent": "done right.",
+    "subheading": "Find trusted local professionals for every task around the house. Transparent pricing, real reviews, guaranteed quality.",
+    "categoriesTitle": "What do you need?",
+    "categoriesSubtitle": "Browse by service category and find the right professional.",
+    "ctaTitle": "Are you a professional?",
+    "ctaSubtitle": "Join hundreds of workers already growing their client base on HouseBuddy.",
+    "ctaButton": "Join as a worker",
+    "footer": "All rights reserved."
+  },
+  "valueProps": {
+    "verifiedTitle": "Verified workers",
+    "verifiedBody": "Every professional is background-checked, reviewed, and rated by the community.",
+    "pricingTitle": "Clear pricing",
+    "pricingBody": "No hidden fees. See the full price before you book — fixed or hourly, your choice.",
+    "reviewsTitle": "Real reviews",
+    "reviewsBody": "Only clients who completed a booking can leave a review. Honest, always."
+  },
+  "categories": {
+    "cleaning": "Cleaning",
+    "plumbing": "Plumbing",
+    "electrical": "Electrical",
+    "painting": "Painting",
+    "gardening": "Gardening",
+    "moving": "Moving",
+    "carpentry": "Carpentry",
+    "other": "Other"
+  },
+  "categoryDescriptions": {
+    "cleaning": "Deep cleans, regular upkeep",
+    "plumbing": "Leaks, installs & more",
+    "electrical": "Safe, certified work",
+    "painting": "Interior & exterior",
+    "gardening": "Yards, pruning, planting",
+    "moving": "Local & long-distance",
+    "carpentry": "Furniture & structures",
+    "other": "Various services"
+  },
+  "search": {
+    "placeholder": "What do you need help with?",
+    "button": "Search"
+  },
+  "auth": {
+    "signInHeading": "Welcome back",
+    "signInSubheading": "Sign in to your HouseBuddy account",
+    "signUpHeading": "Join HouseBuddy",
+    "signUpSubheading": "Connect with trusted professionals in your area"
+  },
+  "dashboard": {
+    "greeting": "Hello, {name} 👋",
+    "subtitle": "Manage your bookings and services from here."
+  },
+  "worker": {
+    "available": "Available",
+    "busy": "Busy",
+    "viewProfile": "View profile",
+    "reviews": "{count, plural, one {# review} other {# reviews}}"
+  },
+  "booking": {
+    "status": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "accept": "Accept",
+    "reject": "Reject",
+    "cancel": "Cancel booking",
+    "markComplete": "Mark complete",
+    "yourWorker": "Your worker",
+    "yourClient": "Your client"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong. Please try again.",
+    "required": "This field is required",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back"
+  }
+}

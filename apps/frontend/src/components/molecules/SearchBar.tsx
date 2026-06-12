@@ -10,6 +10,7 @@ interface SearchBarProps {
   defaultValue?: string;
   onSearch: (query: string) => void;
   isLoading?: boolean;
+  submitLabel?: string;
   className?: string;
 }
 
@@ -18,6 +19,7 @@ export function SearchBar({
   defaultValue = "",
   onSearch,
   isLoading = false,
+  submitLabel = "Search",
   className = "",
 }: SearchBarProps) {
   const [query, setQuery] = useState(defaultValue);
@@ -42,7 +44,7 @@ export function SearchBar({
         className="flex-1"
       />
       <Button type="submit" isLoading={isLoading} size="md" className="shrink-0">
-        Search
+        {submitLabel}
       </Button>
     </form>
   );

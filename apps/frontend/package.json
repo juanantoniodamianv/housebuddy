@@ -16,6 +16,7 @@
     "@clerk/nextjs": "^6.0.0",
     "@housebuddy/shared": "workspace:*",
     "next": "^15.0.0",
+    "next-intl": "^4.13.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

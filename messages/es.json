@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "title": "HouseBuddy — Servicios del Hogar Simplificados",
+    "description": "Conectate con profesionales locales de confianza para limpieza, reparaciones y toda tarea del hogar. Calidad garantizada en tu barrio."
+  },
+  "nav": {
+    "services": "Servicios",
+    "workers": "Profesionales",
+    "signIn": "Iniciar sesión",
+    "getStarted": "Comenzar",
+    "dashboard": "Panel"
+  },
+  "home": {
+    "eyebrow": "Tu barrio, en buenas manos",
+    "heading": "Servicios del hogar,",
+    "headingAccent": "hechos bien.",
+    "subheading": "Encontrá profesionales locales de confianza para cada tarea en casa. Precios transparentes, reseñas reales y calidad garantizada.",
+    "categoriesTitle": "¿Qué necesitás?",
+    "categoriesSubtitle": "Explorá por categoría y encontrá al profesional adecuado.",
+    "ctaTitle": "¿Sos profesional?",
+    "ctaSubtitle": "Sumate a cientos de trabajadores que ya hacen crecer su cartera de clientes en HouseBuddy.",
+    "ctaButton": "Registrarme como profesional",
+    "footer": "Todos los derechos reservados."
+  },
+  "valueProps": {
+    "verifiedTitle": "Profesionales verificados",
+    "verifiedBody": "Cada profesional es revisado, evaluado y calificado por la comunidad.",
+    "pricingTitle": "Precios claros",
+    "pricingBody": "Sin costos ocultos. Conocé el precio completo antes de reservar — fijo o por hora, a tu elección.",
+    "reviewsTitle": "Reseñas reales",
+    "reviewsBody": "Solo clientes que completaron una reserva pueden dejar una reseña. Honesto, siempre."
+  },
+  "categories": {
+    "cleaning": "Limpieza",
+    "plumbing": "Plomería",
+    "electrical": "Electricidad",
+    "painting": "Pintura",
+    "gardening": "Jardinería",
+    "moving": "Mudanzas",
+    "carpentry": "Carpintería",
+    "other": "Otros"
+  },
+  "categoryDescriptions": {
+    "cleaning": "Limpieza profunda y mantenimiento",
+    "plumbing": "Pérdidas, instalaciones y más",
+    "electrical": "Trabajo seguro y certificado",
+    "painting": "Interior y exterior",
+    "gardening": "Patios, poda y plantación",
+    "moving": "Local y larga distancia",
+    "carpentry": "Muebles y estructuras",
+    "other": "Servicios varios"
+  },
+  "search": {
+    "placeholder": "¿Con qué necesitás ayuda?",
+    "button": "Buscar"
+  },
+  "auth": {
+    "signInHeading": "Bienvenido de nuevo",
+    "signInSubheading": "Iniciá sesión en tu cuenta de HouseBuddy",
+    "signUpHeading": "Unite a HouseBuddy",
+    "signUpSubheading": "Conectate con profesionales de confianza en tu zona"
+  },
+  "dashboard": {
+    "greeting": "Hola, {name} 👋",
+    "subtitle": "Administrá tus reservas y servicios desde aquí."
+  },
+  "worker": {
+    "available": "Disponible",
+    "busy": "Ocupado",
+    "viewProfile": "Ver perfil",
+    "reviews": "{count, plural, one {# reseña} other {# reseñas}}"
+  },
+  "booking": {
+    "status": {
+      "pending": "Pendiente",
+      "accepted": "Aceptado",
+      "rejected": "Rechazado",
+      "in_progress": "En progreso",
+      "completed": "Completado",
+      "cancelled": "Cancelado"
+    },
+    "accept": "Aceptar",
+    "reject": "Rechazar",
+    "cancel": "Cancelar reserva",
+    "markComplete": "Marcar como completado",
+    "yourWorker": "Tu profesional",
+    "yourClient": "Tu cliente"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Algo salió mal. Intentá de nuevo.",
+    "required": "Este campo es obligatorio",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "back": "Volver"
+  }
+}
